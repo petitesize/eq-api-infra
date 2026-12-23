@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: eq-api:1.1
+          image: eq-api:1.0
           imagePullPolicy: Never
           ports:
             - containerPort: 8000
