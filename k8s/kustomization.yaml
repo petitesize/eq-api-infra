@@ -1,0 +1,6 @@
+resources:
+  - web.yaml
+configMapGenerator:
+  - name: web-config
+    literals:
+      - LOG_LEVEL=debug
